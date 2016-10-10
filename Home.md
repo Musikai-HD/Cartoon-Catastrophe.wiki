@@ -1,0 +1,1 @@
+Cartoon Catastrophe is a 2d platformer story shoot-em-up. It's a mix between UnderTale and Team Fortress 2. Red and blue are the two sides. In campaign mode, both teams must work together in order to fend off a horde of demons created by the overlord, Insomniac.
